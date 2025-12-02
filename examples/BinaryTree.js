@@ -79,12 +79,6 @@ class BinaryTree {
     let parentNode = null;
     let toVisit = [this.root];
      
-    // find the parent of the node to be deleted
-    // find the node to be deleted
-    // remove the node from the parent
-    // Traverse from the deleted node, taking each node's left and right, adding it to the queue and nullifying in the node
-    // Work through the queue, adding them back onto the tree
-    
     for (let i = 0; i < toVisit.length; i++) {
       let node = toVisit[i];
       
