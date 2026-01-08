@@ -5,10 +5,6 @@ class QueueNode {
     this.next = null;
   }
 
-  setPrev(node) {
-    this.prev = node;
-  }
-
   setNext(node) {
     this.next = node;
   }
@@ -25,7 +21,6 @@ class Queue {
     this.head = this.head || node;
 
     if (this.tail) {
-      node.setPrev(this.tail);
       this.tail.setNext(node);
     }
 
@@ -38,10 +33,6 @@ class Queue {
     if (dequeued) {
       this.head = dequeued.next;
       dequeued.setNext(null);
-
-      if (this.head) {
-        this.head.setPrev(null);
-      }
     }
 
     return dequeued;
